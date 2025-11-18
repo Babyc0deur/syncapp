@@ -51,7 +51,7 @@ class _SyncListScreenState extends State<SyncListScreen> {
 
   List<List<dynamic>> _allSiteRows = [];
   List<List<dynamic>> _filteredSiteRows = [];
-  List<SyncSite> _displayedSites = [];
+  final List<SyncSite> _displayedSites = [];
 
   bool _isLoading = true;
   bool _isFetchingMore = false;
